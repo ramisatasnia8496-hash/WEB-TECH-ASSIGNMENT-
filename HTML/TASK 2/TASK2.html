@@ -1,52 +1,83 @@
-<!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="A simple portfolio page." />
-		<title>Portfolio — Your Name</title>
-		<!-- Add styles.css in the same folder for styling -->
-		<link rel="stylesheet" href="styles.css">
-	</head>
-	<body>
-		<!-- Header / Navigation -->
-		<header>
-			<nav>
-				<ul>
-					<li><a href="#about">About</a></li>
-					<li><a href="#projects">Projects</a></li>
-					<li><a href="#contact">Contact</a></li>
-				</ul>
-			</nav>
-		</header>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>University Admission Form</title>
+</head>
 
-		<!-- Main content -->
-		<main>
-			<section id="about">
-				<h1>Your Name</h1>
-				<p>Short intro or bio goes here.</p>
-			</section>
+<body>
 
-			<section id="projects">
-				<h2>Projects</h2>
-				<p>Links and descriptions for your projects.</p>
-			</section>
+    <h2>University Admission Form</h2>
 
-			<section id="contact">
-				<h2>Contact</h2>
-				<p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
-			</section>
-		</main>
+    <form>
 
-		<!-- Footer -->
-		<footer>
-			<p>&copy; <span id="year"></span> Your Name — Built with HTML</p>
-		</footer>
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
 
-		<script>
-			// small script to keep footer year up to date
-			document.getElementById('year').textContent = new Date().getFullYear();
-		</script>
-	</body>
+            <label>Full Name:</label><br>
+            <input type="text" maxlength="50" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" required><br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date" required><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="male" required> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other<br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Academic Information -->
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label>Previous School/College:</label><br>
+            <input type="text" maxlength="50" required><br><br>
+
+            <label>Grade/Result:</label><br>
+            <input type="text" maxlength="10" required><br><br>
+
+            <label>Preferred Department:</label><br>
+            <select required>
+                <option value="">Select</option>
+                <option>Computer Science</option>
+                <option>Electrical Engineering</option>
+                <option>Business Administration</option>
+                <option>Biotechnology</option>
+            </select><br><br>
+
+            <label>Interests:</label><br>
+            <input type="checkbox" value="sports"> Sports
+            <input type="checkbox" value="music"> Music
+            <input type="checkbox" value="art"> Art
+            <input type="checkbox" value="coding"> Coding<br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Documents -->
+        <fieldset>
+            <legend>Upload Documents</legend>
+
+            <label>Upload Transcript:</label><br>
+            <input type="file" required><br><br>
+
+            <label>Upload Photo:</label><br>
+            <input type="file" required><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Buttons -->
+        <button type="submit">Submit</button>
+        <button type="delete">Delete</button>
+
+    </form>
+
+</body>
 </html>
-

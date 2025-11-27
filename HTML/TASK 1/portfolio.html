@@ -1,52 +1,70 @@
-<!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="A simple portfolio page." />
-		<title>Portfolio — Your Name</title>
-		<!-- Add styles.css in the same folder for styling -->
-		<link rel="stylesheet" href="styles.css">
-	</head>
-	<body>
-		<!-- Header / Navigation -->
-		<header>
-			<nav>
-				<ul>
-					<li><a href="#about">About</a></li>
-					<li><a href="#projects">Projects</a></li>
-					<li><a href="#contact">Contact</a></li>
-				</ul>
-			</nav>
-		</header>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+</head>
 
-		<!-- Main content -->
-		<main>
-			<section id="about">
-				<h1>Your Name</h1>
-				<p>Short intro or bio goes here.</p>
-			</section>
+<body>
 
-			<section id="projects">
-				<h2>Projects</h2>
-				<p>Links and descriptions for your projects.</p>
-			</section>
+    <header>
+        <h1> TASNIA ALAM </h1>
+        <nav>
+            <a href="bio">About Me</a> |
+            <a href="education">Education</a> |
+            <a href="contact">Contact</a>
+        </nav>
+    </header>
 
-			<section id="contact">
-				<h2>Contact</h2>
-				<p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
-			</section>
-		</main>
+    <main>
 
-		<!-- Footer -->
-		<footer>
-			<p>&copy; <span id="year"></span> Your Name — Built with HTML</p>
-		</footer>
+        <section>
+            
+            <p>I am a Computer Science student passionate about building real-world solutions through coding and problem-solving. I’ve worked on projects like a women’s safety system using live tracking and QR-based verification, along with database-driven applications. I enjoy learning new technologies and creating software that makes everyday life safer and easier.</p>
+        </section>
 
-		<script>
-			// small script to keep footer year up to date
-			document.getElementById('year').textContent = new Date().getFullYear();
-		</script>
-	</body>
+        <section>
+            <h2>Educational Qualifications</h2>
+            <table border="1" cellpadding="8">
+                <tr>
+                    <th>Degree</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>BSc in Computer Science</td>
+                    <td>AIUB University</td>
+                    <td>2025</td>
+                </tr>
+                <tr>
+                    <td> IGCSE & IALS</td>
+                    <td>MAPLE LEAF INTERNATIONAL SCHOOL</td>
+                    <td>2022</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2> TO CONTACT ME PLEASE FILL OUT THE FORM BELOW </h2>
+            <form>
+                <h2>Name:</h2>
+                <input type="text"><br><br>
+
+                <h2>E-mail:</h2>
+                <input type="email"><br><br>
+
+                <h2>Message:</h2>
+                <textarea rows="4"></textarea><br><br>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p></p>
+    </footer>
+
+</body>
 </html>
-
