@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+.section {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* Pink theme using RGB (no # codes) */
+#about {
+    background-color: rgb(255, 200, 220);
+}
+
+#education {
+    background-color: rgb(253, 151, 187);
+}
+
+#hobbies {
+    background-color: rgb(245, 98, 140);
+}
+
+hr {
+    border: none;
+    height: 5px;
+    background-color: rgb(255, 120, 160);
+    width: 80%;
+    margin: auto;
+}
