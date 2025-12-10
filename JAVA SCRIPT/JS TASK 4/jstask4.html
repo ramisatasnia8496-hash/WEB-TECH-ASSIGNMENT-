@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+</head>
+<body>
+
+<h2>Student Management System</h2>
+
+<input type="text" id="name" placeholder="Name">
+<input type="text" id="roll" placeholder="Roll">
+<input type="text" id="dept" placeholder="Department">
+<button id="addBtn">Add Student</button>
+
+<table border="1" cellpadding="10">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Roll</th>
+            <th>Department</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody id="studentTable">
+        <tr>
+            <td>TASNIA</td>
+            <td>1</td>
+            <td>CSE</td>
+            <td><button onclick="this.parentElement.parentElement.remove()">Delete</button></td>
+        </tr>
+        <tr>
+            <td>ALAM</td>
+            <td>2</td>
+            <td>BBA</td>
+            <td><button onclick="this.parentElement.parentElement.remove()">Delete</button></td>
+        </tr>
+        <tr>
+            <td>RAMISA</td>
+            <td>3</td>
+            <td>EEE</td>
+            <td><button onclick="this.parentElement.parentElement.remove()">Delete</button></td>
+        </tr>
+    </tbody>
+</table>
+
+<script src="script4.js"></script>
+</body>
+</html>

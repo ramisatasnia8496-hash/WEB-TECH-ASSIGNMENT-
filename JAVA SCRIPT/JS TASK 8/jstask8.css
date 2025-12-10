@@ -1,0 +1,14 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+#rollBox, #deptBox {
+    margin-top: 15px;
+    display: none;
+}
+
+input, select {
+    padding: 8px;
+    width: 200px;
+}
